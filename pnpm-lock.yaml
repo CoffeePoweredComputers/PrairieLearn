@@ -840,8 +840,8 @@ importers:
         specifier: ^1.6.1
         version: 1.6.1
       better-ajv-errors:
-        specifier: ^2.0.3
-        version: 2.0.3(ajv@8.20.0)
+        specifier: ^4.0.0
+        version: 4.0.0(ajv@8.20.0)
       blocked:
         specifier: ^1.3.0
         version: 1.3.0
@@ -4204,9 +4204,9 @@ packages:
     resolution: {integrity: sha512-bxveV4V8v5Yb4ncFTT3rPSgZBOpCkjfK0y4oVVVJwIuDVBRMDXrPyXRL988i5ap9m9bnyEEjWfm5WkBmtffLfA==}
     engines: {node: '>=12.22'}
 
-  '@humanwhocodes/momoa@2.0.4':
-    resolution: {integrity: sha512-RE815I4arJFtt+FVeU1Tgp9/Xvecacji8w/V6XtXsWWH/wz/eNkNbhb+ny/+PlVZjV0rxQpRSQKNKE3lcktHEA==}
-    engines: {node: '>=10.10.0'}
+  '@humanwhocodes/momoa@3.3.13':
+    resolution: {integrity: sha512-AbKq3EW41+HY6pNMJgAOrz68iyiTTf0Nr1JRHHfuG5zwniJ9Dw8J3U7oa1I2ptpqYwmEf1sXKOGK6lbdZ9eqmg==}
+    engines: {node: '>=18'}
 
   '@humanwhocodes/retry@0.4.3':
     resolution: {integrity: sha512-bV0Tgo9K4hfPCek+aMAn81RppFKv2ySDQeMoSZuvTASywNTnVJCArCZE2FWqpvIatKu7VMRLWlR1EazvVhDyhQ==}
@@ -7233,9 +7233,9 @@ packages:
   before-after-hook@4.0.0:
     resolution: {integrity: sha512-q6tR3RPqIB1pMiTRMFcZwuG5T8vwp+vUvEG0vuI6B+Rikh5BfPp2fQ82c925FOs+b0lcFQ8CFrL+KbilfZFhOQ==}
 
-  better-ajv-errors@2.0.3:
-    resolution: {integrity: sha512-t1vxUP+vYKsaYi/BbKo2K98nEAZmfi4sjwvmRT8aOPDzPJeAtLurfoIDazVkLILxO4K+Sw4YrLYnBQ46l6pePg==}
-    engines: {node: '>= 18.20.6'}
+  better-ajv-errors@4.0.0:
+    resolution: {integrity: sha512-OdFyB75h7DbSosNb9+DpmzV4UdzSOoFKiFzva4xjiR8CVueZvDPV6kbbF2hMywTkKgWI+ukax3mK4xdejzTcXg==}
+    engines: {node: '>= 24'}
     peerDependencies:
       ajv: 4.11.8 - 8
 
@@ -9290,10 +9290,6 @@ packages:
   lazystream@1.0.1:
     resolution: {integrity: sha512-b94GiNHQNy6JNTrt5w6zNyffMrNkXZb3KTkCZJb2V1xaEGCk093vkZ2jk3tpaeP33/OiXC+WvK9AxUebnf5nbw==}
     engines: {node: '>= 0.6.3'}
-
-  leven@3.1.0:
-    resolution: {integrity: sha512-qsda+H8jTaUaN/x5vzW2rzc+8Rw4TAQ/4KjB46IwK5VH+IlVeeeje/EoZRpiXvIqjFgK84QffqPztGI3VBLG1A==}
-    engines: {node: '>=6'}
 
   levn@0.4.1:
     resolution: {integrity: sha512-+bT2uH4E5LGE7h/n3evcS/sQlJXCpIp6ym8OWJ5eV6+67Dsql/LaaT7qJBAt2rzfoa/5QBGBhxDix1dMt2kQKQ==}
@@ -13219,7 +13215,7 @@ snapshots:
 
   '@humanwhocodes/module-importer@1.0.1': {}
 
-  '@humanwhocodes/momoa@2.0.4': {}
+  '@humanwhocodes/momoa@3.3.13': {}
 
   '@humanwhocodes/retry@0.4.3': {}
 
@@ -15824,14 +15820,11 @@ snapshots:
 
   before-after-hook@4.0.0: {}
 
-  better-ajv-errors@2.0.3(ajv@8.20.0):
+  better-ajv-errors@4.0.0(ajv@8.20.0):
     dependencies:
-      '@babel/code-frame': 7.29.7
-      '@humanwhocodes/momoa': 2.0.4
+      '@humanwhocodes/momoa': 3.3.13
       ajv: 8.20.0
-      chalk: 4.1.2
       jsonpointer: 5.0.1
-      leven: 3.1.0
 
   bidi-js@1.1.0:
     dependencies:
@@ -18114,8 +18107,6 @@ snapshots:
   lazystream@1.0.1:
     dependencies:
       readable-stream: 2.3.8
-
-  leven@3.1.0: {}
 
   levn@0.4.1:
     dependencies:
